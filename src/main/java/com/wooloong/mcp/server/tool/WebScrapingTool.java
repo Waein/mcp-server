@@ -4,9 +4,11 @@ import org.jsoup.Jsoup;
 import org.jsoup.nodes.Document;
 import org.springframework.ai.tool.annotation.Tool;
 import org.springframework.ai.tool.annotation.ToolParam;
+import org.springframework.stereotype.Service;
 
 import java.io.IOException;
 
+@Service
 public class WebScrapingTool {
 
     @Tool(description = "Scrape the content of a web page")

@@ -6,11 +6,13 @@ import cn.hutool.json.JSONObject;
 import cn.hutool.json.JSONUtil;
 import org.springframework.ai.tool.annotation.Tool;
 import org.springframework.ai.tool.annotation.ToolParam;
+import org.springframework.stereotype.Service;
 
 import java.util.HashMap;
 import java.util.Map;
 
-public class OpenMeteoTool {
+@Service
+public class WeatherTool {
 
     private static final String SEARCH_API_URL = "https://api.open-meteo.com/v1/forecast";
 

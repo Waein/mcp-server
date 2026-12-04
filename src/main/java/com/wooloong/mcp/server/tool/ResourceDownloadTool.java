@@ -5,9 +5,11 @@ import cn.hutool.http.HttpUtil;
 import com.wooloong.mcp.server.constant.FileConstant;
 import org.springframework.ai.tool.annotation.Tool;
 import org.springframework.ai.tool.annotation.ToolParam;
+import org.springframework.stereotype.Service;
 
 import java.io.File;
 
+@Service
 public class ResourceDownloadTool {
 
     @Tool(description = "Download a resource from a given URL")

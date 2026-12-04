@@ -10,9 +10,11 @@ import com.itextpdf.layout.element.Paragraph;
 import com.wooloong.mcp.server.constant.FileConstant;
 import org.springframework.ai.tool.annotation.Tool;
 import org.springframework.ai.tool.annotation.ToolParam;
+import org.springframework.stereotype.Service;
 
 import java.io.IOException;
 
+@Service
 public class PDFGenerationTool {
 
     @Tool(description = "Generate a PDF file with given content")
