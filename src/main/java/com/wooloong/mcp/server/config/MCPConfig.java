@@ -10,7 +10,7 @@ import org.springframework.context.annotation.Configuration;
 public class MCPConfig {
 
     @Bean
-    public ToolCallbackProvider weatherTools(WeatherTool weatherTool) {
+    public ToolCallbackProvider weatherTool(WeatherTool weatherTool) {
         return MethodToolCallbackProvider.builder()
                 .toolObjects(weatherTool)
                 .build();
