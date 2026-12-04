@@ -1,0 +1,39 @@
+# server config
+server:
+  port: 8223
+  servlet:
+    context-path: /api
+
+# spring config
+spring:
+  application:
+    name: mcp-server
+  profiles:
+    active: local
+
+# springdoc config
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  group-configs:
+    - group: 'mcp'
+      paths-to-match:
+        - '/mcp/**'
+      packages-to-scan:
+        - com.wooloong.mcp.server.controller
+  swagger-ui:
+    path: /swagger-ui.html
+    tags-sorter: alpha
+    operations-sorter: alpha
+
+# knife4j config
+knife4j:
+  enable: true
+  setting:
+    language: zh_cn
+
+# log config
+logging:
+  level:
+    org.springframework.ai: DEBUG # spring log level
+    com.wooloong.mcp: DEBUG # service log level
