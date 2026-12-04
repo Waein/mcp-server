@@ -1,0 +1,11 @@
+spring:
+  ai:
+    mcp:
+      server:
+        annotation-scanner:
+          enabled: true
+        enabled: true
+        type: sync
+        request-timeout: 20s
+        streamable-http:
+          mcp-endpoint: /mcp
