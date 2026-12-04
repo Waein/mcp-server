@@ -12,7 +12,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 @Service
-public class WeatherTool {
+public class OpenMeteoTool {
 
     private static final String SEARCH_API_URL = "https://api.open-meteo.com/v1/forecast";
 
