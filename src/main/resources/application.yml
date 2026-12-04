@@ -2,14 +2,14 @@
 server:
   port: 8223
   servlet:
-    context-path: /api
+    context-path: /
 
 # spring config
 spring:
   application:
     name: mcp-server
   profiles:
-    active: local
+    active: prod
 
 # springdoc config
 springdoc:

@@ -1,0 +1,10 @@
+spring:
+  ai:
+    mcp:
+      server:
+        instructions: "This server provides weather information tools and file opt and web resources opt"
+        name: wl-sse-mcp-server
+        type: sync
+        streamable-http:
+          mcp-endpoint: /mcp
+        version: 1.0.0
